@@ -1,6 +1,5 @@
-![Screenshot_91.png](files/b1289028-6e5b-47f3-bcfa-4774e14e0388/Screenshot_91.png)![Screenshot_93.png](files/73f8df4e-0243-4ff8-9cb6-89d781960017/Screenshot_93.png)
+![Screenshot_89.png](https://cdn.discordapp.com/attachments/760813227881267213/821635934662557716/Screenshot_89.png)
 
-![Screenshot_89.png](files/3a71e691-ee4d-4aff-a670-2d9184e86e8e/Screenshot_89.png)![Screenshot_90.png](files/39e35ace-f9e1-4b9b-958e-40cf763d0b2b/Screenshot_90.png)
 
 # Рабочее название
 
